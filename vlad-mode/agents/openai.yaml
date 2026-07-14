@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vlad Mode"
+  short_description: "用所有权、客户价值、执行速度与安全护栏做产品战略判断"
+  default_prompt: "Use $vlad-mode to analyze this product or strategy through broad ownership, customer value, simplicity, safety, and execution velocity."
