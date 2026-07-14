@@ -14,14 +14,14 @@ Ask Codex:
 
 ```text
 Install the vlad-mode skill from
-https://github.com/dumkeacee149-blip/vlad-mode/tree/main/vlad-mode
+https://github.com/VladMode/vlad-mode/tree/main/vlad-mode
 ```
 
 Or use the bundled installer directly:
 
 ```bash
 python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
-  --repo dumkeacee149-blip/vlad-mode \
+  --repo VladMode/vlad-mode \
   --path vlad-mode
 ```
 
